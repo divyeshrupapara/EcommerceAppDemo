@@ -6,9 +6,11 @@
 //
 
 import UIKit
+import CoreData
 
 class RegisterViewController: UIViewController {
     
+    @IBOutlet weak var imgProfile: UIImageView!
     @IBOutlet weak var viewForDob: UIView!
     @IBOutlet weak var lblDob: UILabel!
     @IBOutlet weak var txtUserName: UITextField!
@@ -21,7 +23,7 @@ class RegisterViewController: UIViewController {
     var objNavigateEditProfile : PageType = .Register
     override func viewDidLoad() {
         super.viewDidLoad()
-        // Do any additional setup after loading the view.
+        
         if objNavigateEditProfile == .EditProfile{
             self.title = "Edit Profile"
             btnRegisterSubmit.setTitle("Edit Profile", for: .normal)
@@ -32,11 +34,23 @@ class RegisterViewController: UIViewController {
             btnRegisterSubmit.setTitle("Register", for: .normal)
         }
         
+        let imgPicker = UITapGestureRecognizer(target: self, action: #selector(imgTap))
+        imgProfile.addGestureRecognizer(imgPicker)
+        
         setPadding(textfield: [txtUserName, txtEmail, txtPassword, txtConfirmPassword])
         
         viewStyle(textfield: [txtUserName, txtEmail, txtPassword, txtConfirmPassword, viewForDob, btnRegisterSubmit])
-    
+        
+        imgProfile.viewStyle(cornerRadius: imgProfile.frame.size.width/2, borderWidth: 1, borderColor: .systemGray)
+        
         lblDob.textColor = .lightGray
+    }
+    
+    @objc func imgTap() {
+        let pickerController = UIImagePickerController()
+        pickerController.delegate = self
+        pickerController.allowsEditing = true
+        present(pickerController, animated: true)
     }
     
     func viewStyle(textfield: [UIView]){
@@ -91,6 +105,28 @@ class RegisterViewController: UIViewController {
         let email = txtEmail.text ?? ""
         let password = txtPassword.text ?? ""
         let confirmpassword = txtConfirmPassword.text ?? ""
+        
+        guard let appDelegate = UIApplication.shared.delegate as? AppDelegate else { return }
+        let context = appDelegate.persistentContainer.viewContext
+        
+        let user = NSEntityDescription.insertNewObject(forEntityName: "User", into: context)
+        
+        user.setValue(username, forKey: "username")
+        user.setValue(email, forKey: "email")
+        user.setValue(password, forKey: "password")
+        user.setValue(lblDob.text ?? "", forKey: "dob")
+        
+        // Convert UIImage to Data
+        if let image = imgProfile.image, let imageData = image.jpegData(compressionQuality: 0.8) {
+            user.setValue(imageData, forKey: "profileImage")
+        }
+        
+        do {
+            try context.save()
+            print("✅ User registered successfully with image.")
+        } catch {
+            print("❌ Failed to save user: \(error.localizedDescription)")
+        }
         
         if email.isEmpty && password.isEmpty && confirmpassword.isEmpty && username.isEmpty {
             UIAlertController.showAlert(title: "Missing Info", message: "Please enter your username email password and confirm password.", viewController : self)

@@ -20,8 +20,6 @@ class AddressListViewController: UIViewController {
         viewStyle(textfield: [btnAddNewAddress])
         
         tblAddressList.register(UINib(nibName: "AddressListTableViewCell", bundle : nil), forCellReuseIdentifier: "AddressListTableViewCell")
-        
-        
     }
     
     func viewStyle(textfield: [UIView]){

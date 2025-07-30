@@ -14,9 +14,6 @@ extension AddressViewController : UITextFieldDelegate {
         return true
     }
     
-    func textFieldDidBeginEditing(_ textField: UITextField) {
-    }
-    
     func textFieldShouldReturn(_ textField: UITextField) -> Bool {
         
         if textField == txtFirstName && textField.returnKeyType == .next {
@@ -51,4 +48,53 @@ extension AddressViewController : UITextFieldDelegate {
         }
         return true
     }
+    
+    func textFieldDidBeginEditing(_ textField: UITextField) {
+        if textField == txtState {
+            isSelectingState = true
+            pickerView.reloadAllComponents()
+            if let selectedState = txtState.text,
+               let index = stateList.firstIndex(of: selectedState) {
+                pickerView.selectRow(index, inComponent: 0, animated: false)
+            }
+        } else if textField == txtCity {
+            isSelectingState = false
+            if txtState.text?.isEmpty ?? true {
+                UIAlertController.showAlert(title: "Error", message: "Please select a state first.", viewController: self)
+                textField.resignFirstResponder()
+            } else {
+                pickerView.reloadAllComponents()
+                if let selectedCity = txtCity.text,
+                   let index = cityList.firstIndex(of: selectedCity) {
+                    pickerView.selectRow(index, inComponent: 0, animated: false)
+                }
+            }
+        }
+    }
 }
+
+extension AddressViewController: UIPickerViewDelegate, UIPickerViewDataSource {
+    
+    func numberOfComponents(in pickerView: UIPickerView) -> Int {
+        return 1
+    }
+    func pickerView(_ pickerView: UIPickerView, numberOfRowsInComponent component: Int) -> Int {
+        return isSelectingState ? stateList.count : cityList.count
+    }
+    func pickerView(_ pickerView: UIPickerView, titleForRow row: Int, forComponent component: Int) -> String? {
+        return isSelectingState ? stateList[row] : cityList[row]
+    }
+    func pickerView(_ pickerView: UIPickerView, didSelectRow row: Int, inComponent component: Int) {
+        if isSelectingState {
+            selectedState = stateList[row]
+            txtState.text = selectedState
+            cityList = ClassState.cities(forState: selectedState!)
+            txtCity.text = "" // reset city if state changes
+            txtCity.isUserInteractionEnabled = true
+        } else {
+            selectedCity = cityList[row]
+            txtCity.text = selectedCity
+        }
+    }
+}
+

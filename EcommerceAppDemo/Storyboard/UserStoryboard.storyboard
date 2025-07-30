@@ -190,11 +190,19 @@
                         <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
+                            <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="person.circle" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="daB-OF-4VO">
+                                <rect key="frame" x="151" y="144.66666666666666" width="100" height="98.666666666666686"/>
+                                <color key="tintColor" name="ButtonBackGroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="100" id="3hz-in-pbR"/>
+                                    <constraint firstAttribute="height" constant="100" id="vXC-9S-2CC"/>
+                                </constraints>
+                            </imageView>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="y46-Jo-BuZ">
-                                <rect key="frame" x="20" y="144" width="362" height="400"/>
+                                <rect key="frame" x="16" y="264" width="370" height="400"/>
                                 <subviews>
                                     <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Username" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="FQt-nN-Ygq">
-                                        <rect key="frame" x="0.0" y="0.0" width="362" height="50"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="370" height="50"/>
                                         <color key="backgroundColor" name="SearchTextFieldBackgroundColor"/>
                                         <constraints>
                                             <constraint firstAttribute="height" constant="50" id="CJt-q6-OWR"/>
@@ -207,7 +215,7 @@
                                         </connections>
                                     </textField>
                                     <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Email" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="5P9-Js-EMf">
-                                        <rect key="frame" x="0.0" y="70" width="362" height="50"/>
+                                        <rect key="frame" x="0.0" y="70" width="370" height="50"/>
                                         <color key="backgroundColor" name="SearchTextFieldBackgroundColor"/>
                                         <color key="textColor" name="SearchTextFieldTextColor"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="16"/>
@@ -217,16 +225,16 @@
                                         </connections>
                                     </textField>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="FAI-O5-r9T">
-                                        <rect key="frame" x="0.0" y="140" width="362" height="50"/>
+                                        <rect key="frame" x="0.0" y="140" width="370" height="50"/>
                                         <subviews>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Date of Birth" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="D5z-kQ-XYS">
-                                                <rect key="frame" x="10" y="0.0" width="352" height="50"/>
+                                                <rect key="frame" x="10" y="0.0" width="360" height="50"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="16"/>
                                                 <color key="textColor" name="PrimaryTextColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="right" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Fto-R3-8O9">
-                                                <rect key="frame" x="0.0" y="0.0" width="352" height="50"/>
+                                                <rect key="frame" x="0.0" y="0.0" width="360" height="50"/>
                                                 <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
                                                 <color key="tintColor" name="ButtonBackGroundColor"/>
                                                 <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
@@ -252,7 +260,7 @@
                                         </constraints>
                                     </view>
                                     <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="yax-BT-8Ts">
-                                        <rect key="frame" x="0.0" y="210" width="362" height="50"/>
+                                        <rect key="frame" x="0.0" y="210" width="370" height="50"/>
                                         <color key="backgroundColor" name="SearchTextFieldBackgroundColor"/>
                                         <color key="textColor" name="SearchTextFieldTextColor"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="16"/>
@@ -262,7 +270,7 @@
                                         </connections>
                                     </textField>
                                     <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Confirm Password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="JlA-fm-9Sx">
-                                        <rect key="frame" x="0.0" y="280" width="362" height="50"/>
+                                        <rect key="frame" x="0.0" y="280" width="370" height="50"/>
                                         <color key="backgroundColor" name="SearchTextFieldBackgroundColor"/>
                                         <color key="textColor" name="SearchTextFieldTextColor"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="16"/>
@@ -272,7 +280,7 @@
                                         </connections>
                                     </textField>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="arY-Gy-2RG">
-                                        <rect key="frame" x="0.0" y="350" width="362" height="50"/>
+                                        <rect key="frame" x="0.0" y="350" width="370" height="50"/>
                                         <color key="backgroundColor" name="ButtonBackGroundColor"/>
                                         <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
                                         <color key="tintColor" name="ButtonTextColor"/>
@@ -287,14 +295,17 @@
                         <viewLayoutGuide key="safeArea" id="HfB-0l-yE6"/>
                         <color key="backgroundColor" name="AppBackgroundColor"/>
                         <constraints>
-                            <constraint firstItem="HfB-0l-yE6" firstAttribute="trailing" secondItem="y46-Jo-BuZ" secondAttribute="trailing" constant="20" id="TKc-b4-Qne"/>
-                            <constraint firstItem="y46-Jo-BuZ" firstAttribute="leading" secondItem="HfB-0l-yE6" secondAttribute="leading" constant="20" id="eDl-Kx-uEZ"/>
-                            <constraint firstItem="y46-Jo-BuZ" firstAttribute="top" secondItem="HfB-0l-yE6" secondAttribute="top" constant="20" id="tsF-8p-53D"/>
+                            <constraint firstItem="daB-OF-4VO" firstAttribute="centerX" secondItem="FOA-R5-D69" secondAttribute="centerX" id="8Mo-44-gFJ"/>
+                            <constraint firstItem="daB-OF-4VO" firstAttribute="top" secondItem="HfB-0l-yE6" secondAttribute="top" constant="20" id="I7A-rU-dtR"/>
+                            <constraint firstItem="HfB-0l-yE6" firstAttribute="trailing" secondItem="y46-Jo-BuZ" secondAttribute="trailing" constant="16" id="QJq-Bf-2N1"/>
+                            <constraint firstItem="y46-Jo-BuZ" firstAttribute="top" secondItem="daB-OF-4VO" secondAttribute="bottom" constant="20" id="Vr4-uO-0wb"/>
+                            <constraint firstItem="y46-Jo-BuZ" firstAttribute="leading" secondItem="HfB-0l-yE6" secondAttribute="leading" constant="16" id="qaC-qK-L8N"/>
                         </constraints>
                     </view>
                     <connections>
                         <outlet property="btnDob" destination="Fto-R3-8O9" id="REx-C7-uEJ"/>
                         <outlet property="btnRegisterSubmit" destination="arY-Gy-2RG" id="URi-7v-Dhp"/>
+                        <outlet property="imgProfile" destination="daB-OF-4VO" id="eZo-lP-pzK"/>
                         <outlet property="lblDob" destination="D5z-kQ-XYS" id="VEg-Li-TJy"/>
                         <outlet property="txtConfirmPassword" destination="JlA-fm-9Sx" id="urr-Ay-pVf"/>
                         <outlet property="txtEmail" destination="5P9-Js-EMf" id="e3d-qU-dCo"/>
@@ -402,6 +413,9 @@
                                                             <outlet property="delegate" destination="r95-ZE-OLh" id="qMj-AU-atQ"/>
                                                         </connections>
                                                     </textField>
+                                                    <pickerView hidden="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="T99-Sv-hJp">
+                                                        <rect key="frame" x="0.0" y="410" width="370" height="0.0"/>
+                                                    </pickerView>
                                                     <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter your city" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="fyk-A4-DOH">
                                                         <rect key="frame" x="0.0" y="420" width="370" height="50"/>
                                                         <color key="backgroundColor" name="SearchTextFieldBackgroundColor"/>
@@ -412,6 +426,9 @@
                                                             <outlet property="delegate" destination="r95-ZE-OLh" id="Htj-wN-cLt"/>
                                                         </connections>
                                                     </textField>
+                                                    <pickerView hidden="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="sMY-Qc-KHr">
+                                                        <rect key="frame" x="0.0" y="480" width="370" height="0.0"/>
+                                                    </pickerView>
                                                     <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter address line 1" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="rP3-Hi-fFT">
                                                         <rect key="frame" x="0.0" y="490" width="370" height="50"/>
                                                         <color key="backgroundColor" name="SearchTextFieldBackgroundColor"/>
@@ -477,6 +494,8 @@
                     </view>
                     <connections>
                         <outlet property="btnAddressSubmit" destination="9mS-UT-dir" id="YPC-FH-uKa"/>
+                        <outlet property="pickerViewCity" destination="sMY-Qc-KHr" id="EYR-rf-rLb"/>
+                        <outlet property="pickerViewState" destination="T99-Sv-hJp" id="jzO-gT-sVr"/>
                         <outlet property="txtAddressLine1" destination="rP3-Hi-fFT" id="dx6-6m-9k7"/>
                         <outlet property="txtAddressLine2" destination="Cnf-qM-kSu" id="31g-SN-4Af"/>
                         <outlet property="txtCity" destination="fyk-A4-DOH" id="WOn-qL-tjX"/>
@@ -559,6 +578,7 @@
     <resources>
         <image name="calendar" catalog="system" width="128" height="107"/>
         <image name="ic_app_logo" width="1024" height="1024"/>
+        <image name="person.circle" catalog="system" width="128" height="123"/>
         <namedColor name="AppBackgroundColor">
             <color red="0.96078431372549022" green="0.96862745098039216" blue="0.98039215686274506" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </namedColor>

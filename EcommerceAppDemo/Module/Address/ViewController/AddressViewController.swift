@@ -15,16 +15,35 @@ class AddressViewController: UIViewController {
     @IBOutlet weak var txtMobileNo: UITextField!
     @IBOutlet weak var txtDob: UITextField!
     @IBOutlet weak var txtState: UITextField!
+    @IBOutlet weak var pickerViewState: UIPickerView!
     @IBOutlet weak var txtCity: UITextField!
+    @IBOutlet weak var pickerViewCity: UIPickerView!
     @IBOutlet weak var txtAddressLine1: UITextField!
     @IBOutlet weak var txtAddressLine2: UITextField!
     @IBOutlet weak var txtPincode: UITextField!
     @IBOutlet weak var btnAddressSubmit: UIButton!
+    
+    var selectedState: String?
+       var selectedCity: String?
+       var isSelectingState = true
+       let stateList = ClassState.stateList
+       var cityList: [String] = []
+       let pickerView = UIPickerView()
+
     var objAddress: ClassAddress?
     override func viewDidLoad() {
         super.viewDidLoad()
         
         self.title = "Add Address"
+        
+        pickerView.delegate = self
+        pickerView.dataSource = self
+        
+        txtState.delegate = self
+        txtCity.delegate = self
+        
+        txtState.inputView = pickerView
+        txtCity.inputView = pickerView
         
         if let obj = objAddress {
             self.title = "Edit Address"
@@ -56,6 +75,9 @@ class AddressViewController: UIViewController {
         for item in textfield {
             item.setPadding(left: 10, right: 10)
         }
+    }
+    
+    @IBAction func btnSetCityClick(_ sender: Any) {
     }
     
     @IBAction func btnAddressSubmitClick(_ sender: Any) {
