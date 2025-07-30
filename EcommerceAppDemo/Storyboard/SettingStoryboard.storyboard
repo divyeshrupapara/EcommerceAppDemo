@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_3" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Setting View Controller-->
+        <scene sceneID="s0d-6b-0kx">
+            <objects>
+                <viewController storyboardIdentifier="SettingViewController" id="Y6W-OH-hqX" customClass="SettingViewController" customModule="EcommerceAppDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="5EZ-qb-Rvc">
+                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="GXB-Hb-GTf">
+                                <rect key="frame" x="0.0" y="134" width="402" height="662"/>
+                                <color key="backgroundColor" name="AppBackgroundColor"/>
+                                <connections>
+                                    <outlet property="dataSource" destination="Y6W-OH-hqX" id="k2X-Hl-xME"/>
+                                    <outlet property="delegate" destination="Y6W-OH-hqX" id="rpM-2g-zel"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vDu-zF-Fre"/>
+                        <color key="backgroundColor" name="AppBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="bottom" secondItem="GXB-Hb-GTf" secondAttribute="bottom" constant="10" id="03e-NN-Ivd"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" secondItem="GXB-Hb-GTf" secondAttribute="trailing" id="3g7-x5-Ufr"/>
+                            <constraint firstItem="GXB-Hb-GTf" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" id="ZNo-W9-C8t"/>
+                            <constraint firstItem="GXB-Hb-GTf" firstAttribute="top" secondItem="vDu-zF-Fre" secondAttribute="top" constant="10" id="dsu-4f-Ejq"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="tblSetting" destination="GXB-Hb-GTf" id="zUk-Ql-hCb"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ief-a0-LHa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="48" y="-2"/>
+        </scene>
+        <!--About Us View Controller-->
+        <scene sceneID="7nm-Et-3bI">
+            <objects>
+                <viewController storyboardIdentifier="AboutUsViewController" id="bWl-uq-30R" customClass="AboutUsViewController" customModule="EcommerceAppDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="fhh-Nv-9Fj">
+                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" textAlignment="natural" selectable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HZd-PO-8Kh">
+                                <rect key="frame" x="16" y="140" width="370" height="650"/>
+                                <color key="backgroundColor" name="AppBackgroundColor"/>
+                                <string key="text">Welcome to Shopping App – Your Global Apple Destination!
+At GlobeGadget, we believe in bringing the finest Apple technology right to your fingertips. Whether you’re searching for the latest iPhone, exploring top-tier Apple accessories, or upgrading your digital lifestyle — we’ve got you covered.
+Founded with a passion for innovation and quality, GlobeGadget is your trusted source for genuine Apple products. We’re not just an online store — we’re a community of Apple enthusiasts dedicated to providing:
+Authentic, high-quality products
+
+Fast and secure delivery
+
+Responsive customer support
+
+Easy return and exchange policy
+
+Our vision is to make premium Apple devices accessible to everyone, everywhere — with a seamless shopping experience that matches the elegance of the products we sell.
+Join the GlobeGadget family and experience the future — one Apple product at a time.
+</string>
+                                <color key="textColor" name="PrimaryTextColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="UOt-nl-OtD"/>
+                        <color key="backgroundColor" name="AppBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="UOt-nl-OtD" firstAttribute="trailing" secondItem="HZd-PO-8Kh" secondAttribute="trailing" constant="16" id="7fC-xB-gAz"/>
+                            <constraint firstItem="HZd-PO-8Kh" firstAttribute="top" secondItem="UOt-nl-OtD" secondAttribute="top" constant="16" id="GYH-Dq-Srl"/>
+                            <constraint firstItem="UOt-nl-OtD" firstAttribute="bottom" secondItem="HZd-PO-8Kh" secondAttribute="bottom" constant="16" id="Z7C-Sf-rtj"/>
+                            <constraint firstItem="HZd-PO-8Kh" firstAttribute="leading" secondItem="UOt-nl-OtD" secondAttribute="leading" constant="16" id="bgf-Gf-UFE"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Gb2-6R-2kH" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="955" y="-2"/>
+        </scene>
+        <!--Privacy Policy View Controller-->
+        <scene sceneID="GIY-si-a6a">
+            <objects>
+                <viewController storyboardIdentifier="PrivacyPolicyViewController" id="FKD-Cc-VYh" customClass="PrivacyPolicyViewController" customModule="EcommerceAppDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="6jQ-vz-70X">
+                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" textAlignment="natural" selectable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9bb-Qu-ehm">
+                                <rect key="frame" x="16" y="140" width="370" height="650"/>
+                                <color key="backgroundColor" name="AppBackgroundColor"/>
+                                <string key="text">At Shopping App, we respect your privacy and are committed to protecting your personal information. When you use our app, we may collect basic details such as your name, email, phone number, and delivery address to help process your orders and provide customer support.
+We do not sell or share your personal information with third-party advertisers. All payment information is handled securely through trusted payment gateways. Your data is stored safely and only used to improve your shopping experience.
+By using Shopping App, you agree to the collection and use of your information as described in this policy. If you have any questions or concerns, feel free to contact us at support@shoppingapp.com
+</string>
+                                <color key="textColor" name="PrimaryTextColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="uCL-yf-52l"/>
+                        <color key="backgroundColor" name="AppBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="9bb-Qu-ehm" firstAttribute="leading" secondItem="uCL-yf-52l" secondAttribute="leading" constant="16" id="CPv-3w-lnD"/>
+                            <constraint firstItem="9bb-Qu-ehm" firstAttribute="top" secondItem="uCL-yf-52l" secondAttribute="top" constant="16" id="RiL-nu-5Xh"/>
+                            <constraint firstItem="uCL-yf-52l" firstAttribute="bottom" secondItem="9bb-Qu-ehm" secondAttribute="bottom" constant="16" id="sCI-km-8La"/>
+                            <constraint firstItem="uCL-yf-52l" firstAttribute="trailing" secondItem="9bb-Qu-ehm" secondAttribute="trailing" constant="16" id="x6X-ML-OV1"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="3Q4-K4-UtR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1749" y="-3"/>
+        </scene>
+        <!--Term Condition View Controller-->
+        <scene sceneID="Mn0-XK-Mc4">
+            <objects>
+                <viewController storyboardIdentifier="TermConditionViewController" id="f5z-Lo-OE7" customClass="TermConditionViewController" customModule="EcommerceAppDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="LUB-al-FNf">
+                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" textAlignment="natural" selectable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YRt-3E-OEK">
+                                <rect key="frame" x="16" y="140" width="370" height="650"/>
+                                <color key="backgroundColor" name="AppBackgroundColor"/>
+                                <string key="text">By using the Shopping App, you agree to follow the terms mentioned below.
+All the products listed in the app are subject to availability. Prices may change without prior notice. We make sure all product details are accurate, but we are not responsible for any errors in descriptions or pricing.
+When placing an order, please ensure that your information is correct. Once an order is confirmed, it cannot be cancelled or changed. In case of any issues, you can contact our support team.
+All payments made through the app are secure. We are not responsible for any issues caused by third-party payment services.
+Using our app means you accept these terms. If you do not agree with any part of them, please do not use the app.
+For any questions, contact us at support@shoppingapp.com.
+</string>
+                                <color key="textColor" name="PrimaryTextColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="7YP-OJ-wst"/>
+                        <color key="backgroundColor" name="AppBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="7YP-OJ-wst" firstAttribute="bottom" secondItem="YRt-3E-OEK" secondAttribute="bottom" constant="16" id="712-Gg-Kei"/>
+                            <constraint firstItem="YRt-3E-OEK" firstAttribute="leading" secondItem="7YP-OJ-wst" secondAttribute="leading" constant="16" id="Cuf-FO-mFU"/>
+                            <constraint firstItem="7YP-OJ-wst" firstAttribute="trailing" secondItem="YRt-3E-OEK" secondAttribute="trailing" constant="16" id="SdJ-4L-kgp"/>
+                            <constraint firstItem="YRt-3E-OEK" firstAttribute="top" secondItem="7YP-OJ-wst" secondAttribute="top" constant="16" id="opb-fd-r7O"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ed0-Xk-jUO" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2489" y="-2"/>
+        </scene>
+        <!--Contact Us View Controller-->
+        <scene sceneID="FxC-4q-cmd">
+            <objects>
+                <viewController storyboardIdentifier="ContactUsViewController" id="qkY-PQ-H59" customClass="ContactUsViewController" customModule="EcommerceAppDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="7w8-Kp-yuL">
+                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="Ifh-SD-RF2">
+                                <rect key="frame" x="20" y="144" width="362" height="120"/>
+                                <subviews>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="jz7-6a-Csg">
+                                        <rect key="frame" x="0.0" y="0.0" width="362" height="50"/>
+                                        <color key="backgroundColor" name="SearchTextFieldBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="LVp-Qe-ef3"/>
+                                        </constraints>
+                                        <color key="textColor" name="SearchTextFieldTextColor"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                        <textInputTraits key="textInputTraits" returnKeyType="next"/>
+                                        <connections>
+                                            <outlet property="delegate" destination="qkY-PQ-H59" id="8xl-TA-GUS"/>
+                                        </connections>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Email" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="ye0-zp-8oT">
+                                        <rect key="frame" x="0.0" y="70" width="362" height="50"/>
+                                        <color key="backgroundColor" name="SearchTextFieldBackgroundColor"/>
+                                        <color key="textColor" name="SearchTextFieldTextColor"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                        <textInputTraits key="textInputTraits" returnKeyType="next"/>
+                                        <connections>
+                                            <outlet property="delegate" destination="qkY-PQ-H59" id="PqP-ug-rHP"/>
+                                        </connections>
+                                    </textField>
+                                </subviews>
+                            </stackView>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="9Xa-YM-Q4i">
+                                <rect key="frame" x="20" y="284" width="362" height="200"/>
+                                <color key="backgroundColor" name="SearchTextFieldBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="200" id="bV0-81-b26"/>
+                                </constraints>
+                                <color key="textColor" name="SearchTextFieldTextColor"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences" returnKeyType="done"/>
+                                <connections>
+                                    <outlet property="delegate" destination="qkY-PQ-H59" id="bOf-VK-mC8"/>
+                                </connections>
+                            </textView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kLw-Zh-PC9">
+                                <rect key="frame" x="20" y="504" width="362" height="50"/>
+                                <color key="backgroundColor" name="ButtonBackGroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="oba-UU-bcu"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" title="Submit">
+                                    <color key="titleColor" name="ButtonTextColor"/>
+                                </state>
+                                <connections>
+                                    <action selector="btnContactSubmitClick:" destination="qkY-PQ-H59" eventType="touchUpInside" id="lrd-5c-vyc"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="z1L-Ey-l3k"/>
+                        <color key="backgroundColor" name="AppBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Ifh-SD-RF2" firstAttribute="top" secondItem="z1L-Ey-l3k" secondAttribute="top" constant="20" id="2jO-hm-kJO"/>
+                            <constraint firstItem="9Xa-YM-Q4i" firstAttribute="leading" secondItem="z1L-Ey-l3k" secondAttribute="leading" constant="20" id="4ML-4k-nWa"/>
+                            <constraint firstItem="z1L-Ey-l3k" firstAttribute="trailing" secondItem="9Xa-YM-Q4i" secondAttribute="trailing" constant="20" id="7dr-uV-e4Y"/>
+                            <constraint firstItem="9Xa-YM-Q4i" firstAttribute="top" secondItem="Ifh-SD-RF2" secondAttribute="bottom" constant="20" id="CKL-50-fdN"/>
+                            <constraint firstAttribute="trailing" secondItem="Ifh-SD-RF2" secondAttribute="trailing" constant="20" id="gW1-Cb-KaN"/>
+                            <constraint firstItem="kLw-Zh-PC9" firstAttribute="top" secondItem="9Xa-YM-Q4i" secondAttribute="bottom" constant="20" id="hr1-aT-GPd"/>
+                            <constraint firstItem="Ifh-SD-RF2" firstAttribute="leading" secondItem="z1L-Ey-l3k" secondAttribute="leading" constant="20" id="wgo-tG-cQM"/>
+                            <constraint firstItem="kLw-Zh-PC9" firstAttribute="leading" secondItem="z1L-Ey-l3k" secondAttribute="leading" constant="20" id="yZF-1i-NIH"/>
+                            <constraint firstItem="z1L-Ey-l3k" firstAttribute="trailing" secondItem="kLw-Zh-PC9" secondAttribute="trailing" constant="20" id="yxi-b7-0rP"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="btnContactSubmit" destination="kLw-Zh-PC9" id="hlP-EX-9WB"/>
+                        <outlet property="txtContactEmail" destination="ye0-zp-8oT" id="5yZ-jB-nPh"/>
+                        <outlet property="txtContactMessage" destination="9Xa-YM-Q4i" id="UTw-LG-ecZ"/>
+                        <outlet property="txtContactName" destination="jz7-6a-Csg" id="6Sa-i9-zHW"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Uzs-Dk-dni" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3258.7786259541986" y="-2.1126760563380285"/>
+        </scene>
+        <!--Wish List View Controller-->
+        <scene sceneID="0hm-G2-Bey">
+            <objects>
+                <viewController storyboardIdentifier="WishListViewController" id="6Q5-GY-V0o" customClass="WishListViewController" customModule="EcommerceAppDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="rVQ-r8-uBa">
+                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="prh-pG-zXQ"/>
+                        <color key="backgroundColor" name="AppBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="F5Q-PR-gXk" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4106" y="-2"/>
+        </scene>
+        <!--Edit Profile View Controller-->
+        <scene sceneID="s9N-EK-JlK">
+            <objects>
+                <viewController storyboardIdentifier="EditProfileViewController" id="wer-qn-SyK" customClass="EditProfileViewController" customModule="EcommerceAppDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="CuI-G2-6cq">
+                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="dun-5U-90l"/>
+                        <color key="backgroundColor" name="AppBackgroundColor"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="hFd-pu-zUy" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4944" y="-2"/>
+        </scene>
+        <!--Web View View Controller-->
+        <scene sceneID="EUG-6G-dPi">
+            <objects>
+                <viewController storyboardIdentifier="WebViewViewController" id="Nfz-OP-VpP" customClass="WebViewViewController" customModule="EcommerceAppDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Wsr-6w-3km">
+                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <wkWebView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="4CF-S2-wDa">
+                                <rect key="frame" x="0.0" y="124" width="402" height="682"/>
+                                <color key="backgroundColor" name="AppBackgroundColor"/>
+                                <wkWebViewConfiguration key="configuration">
+                                    <audiovisualMediaTypes key="mediaTypesRequiringUserActionForPlayback" none="YES"/>
+                                    <wkPreferences key="preferences"/>
+                                </wkWebViewConfiguration>
+                            </wkWebView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="XvK-Qf-gir">
+                                <rect key="frame" x="182.66666666666666" y="446.66666666666669" width="37" height="37"/>
+                            </activityIndicatorView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="a9R-np-c3P"/>
+                        <color key="backgroundColor" name="AppBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="4CF-S2-wDa" firstAttribute="top" secondItem="a9R-np-c3P" secondAttribute="top" id="0Gh-vI-z0H"/>
+                            <constraint firstItem="XvK-Qf-gir" firstAttribute="centerX" secondItem="4CF-S2-wDa" secondAttribute="centerX" id="63D-Vn-S77"/>
+                            <constraint firstItem="XvK-Qf-gir" firstAttribute="centerY" secondItem="4CF-S2-wDa" secondAttribute="centerY" id="REc-g4-oQD"/>
+                            <constraint firstItem="4CF-S2-wDa" firstAttribute="leading" secondItem="a9R-np-c3P" secondAttribute="leading" id="Suu-h4-vgW"/>
+                            <constraint firstItem="a9R-np-c3P" firstAttribute="bottom" secondItem="4CF-S2-wDa" secondAttribute="bottom" id="c9o-4o-52d"/>
+                            <constraint firstItem="a9R-np-c3P" firstAttribute="trailing" secondItem="4CF-S2-wDa" secondAttribute="trailing" id="n25-UB-Ez8"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="indicatorLoadingWebView" destination="XvK-Qf-gir" id="f7n-DY-tUN"/>
+                        <outlet property="webView" destination="4CF-S2-wDa" id="1ts-YW-uFq"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="yTX-BF-6ha" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="5804" y="-3"/>
+        </scene>
+    </scenes>
+    <resources>
+        <namedColor name="AppBackgroundColor">
+            <color red="0.96078431372549022" green="0.96862745098039216" blue="0.98039215686274506" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="ButtonBackGroundColor">
+            <color red="0.24705882352941178" green="0.31764705882352939" blue="0.70980392156862748" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="ButtonTextColor">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="PrimaryTextColor">
+            <color red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="SearchTextFieldBackgroundColor">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="SearchTextFieldTextColor">
+            <color red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+    </resources>
+</document>

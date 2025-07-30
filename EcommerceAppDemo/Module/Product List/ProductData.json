@@ -1,0 +1,473 @@
+//  Product API for below JSON : https://mocki.io/v1/eb5c6f0d-a306-499d-9ed5-822cdb007e27
+[
+    {
+        "intProductId": 1,
+        "strProductName": "iPhone 16 Pro Max",
+        "strProductCategory": "Flagship Pro Max",
+        "floatProductPrice": 1199,
+        "strProductDescription": "The ultimate iPhone with a massive 6.9\" display, ProMotion, and the best camera system.",
+        "strProductLargeDescription": "The iPhone 16 Pro Max redefines flagship excellence with its breathtaking 6.9-inch ProMotion display, delivering unmatched fluidity and vibrant colors. Powered by the A18 Pro chip, it effortlessly handles demanding tasks while preserving battery life. Capture stunning photos with its enhanced triple-camera system, featuring advanced low-light and 8K video capabilities. Built with aerospace-grade stainless steel, this device exudes luxury and durability.",
+        "strProductImage": [
+            "ic_iphone_16_pro_max 1",
+            "ic_iphone_16_pro_max 2",
+            "ic_iphone_16_pro_max 3",
+            "ic_iphone_16_pro_max 4",
+            "ic_iphone_16_pro_max 5"
+        ],
+        "categoryId": 14,
+        "objProductCategory": "iphone16"
+    },
+    {
+        "intProductId": 2,
+        "strProductName": "iPhone 16 Pro",
+        "strProductCategory": "Flagship Pro",
+        "floatProductPrice": 999,
+        "strProductDescription": "Premium 6.3\" iPhone with advanced A18 Pro chip, triple cameras, and top-tier build.",
+        "strProductLargeDescription": "The iPhone 16 Pro offers the perfect balance of size and power with its 6.3-inch Super Retina XDR display. Enjoy cinematic visuals and smooth scrolling, thanks to ProMotion technology. Equipped with the A18 Pro chip and an advanced triple-camera system, it excels in photography and video, even in the toughest lighting conditions. Designed for durability with surgical-grade stainless steel and Ceramic Shield front cover.",
+        "strProductImage": [
+            "ic_iphone_16_pro 1",
+            "ic_iphone_16_pro 2",
+            "ic_iphone_16_pro 3",
+            "ic_iphone_16_pro 4",
+            "ic_iphone_16_pro 5"
+        ],
+        "categoryId": 14,
+        "objProductCategory": "iphone16"
+    },
+    {
+        "intProductId": 3,
+        "strProductName": "iPhone 16 Plus",
+        "strProductCategory": "Larger Standard",
+        "floatProductPrice": 899,
+        "strProductDescription": "Bigger 6.7\" version of iPhone 16 with excellent battery life and vivid display.",
+        "strProductLargeDescription": "With its expansive 6.7-inch display, the iPhone 16 Plus is perfect for immersive entertainment and productivity. The larger size also accommodates a bigger battery, providing exceptional all-day usage. Experience vibrant colors and precise detail, all powered by the efficient A18 chip. Dual cameras deliver crisp photos and impressive low-light performance.",
+        "strProductImage": [
+            "ic_iphone_16_plus 1",
+            "ic_iphone_16_plus 2",
+            "ic_iphone_16_plus 3",
+            "ic_iphone_16_plus 4",
+            "ic_iphone_16_plus 5"
+        ],
+        "categoryId": 14,
+        "objProductCategory": "iphone16"
+    },
+    {
+        "intProductId": 4,
+        "strProductName": "iPhone 16",
+        "strProductCategory": "Standard",
+        "floatProductPrice": 799,
+        "strProductDescription": "Balanced flagship with A18 chip and bright 6.1\" display.",
+        "strProductLargeDescription": "The iPhone 16 strikes the ideal balance between power and portability. Its 6.1-inch Super Retina XDR display brings your content to life, while the A18 chip ensures fast, responsive performance. The advanced camera system captures stunning photos and 4K videos. Designed with durability in mind, it’s splash, water, and dust resistant.",
+        "strProductImage": [
+            "ic_iphone_16 1",
+            "ic_iphone_16 2",
+            "ic_iphone_16 3",
+            "ic_iphone_16 4",
+            "ic_iphone_16 5"
+        ],
+        "categoryId": 14,
+        "objProductCategory": "iphone16"
+    },
+    {
+        "intProductId": 5,
+        "strProductName": "iPhone 16e",
+        "strProductCategory": "Entry/Budget",
+        "floatProductPrice": 599,
+        "strProductDescription": "Affordable iPhone option with essential features in a familiar design.",
+        "strProductLargeDescription": "Meet the iPhone 16e — the smart choice for those seeking premium Apple quality at a more accessible price. Enjoy a familiar design, bright 6.1-inch display, and the dependable A17 chip for everyday tasks. With its reliable camera system and strong battery life, it’s the perfect companion for daily use.",
+        "strProductImage": [
+            "ic_iphone_16e 1",
+            "ic_iphone_16e 2",
+            "ic_iphone_16e 3",
+            "ic_iphone_16e 4",
+            "ic_iphone_16e 5"
+        ],
+        "categoryId": 14,
+        "objProductCategory": "iphone16"
+    },
+    {
+        "intProductId": 6,
+        "strProductName": "iPhone 15 Pro Max",
+        "strProductCategory": "Flagship Pro Max",
+        "floatProductPrice": 1199,
+        "strProductDescription": "Last year’s top-end iPhone with stunning cameras and large ProMotion screen.",
+        "strProductLargeDescription": "The iPhone 15 Pro Max delivers a cinema-grade experience with its large ProMotion OLED display and advanced triple-camera system. Equipped with a powerful A17 Pro chip, it handles intensive tasks with ease. Enjoy immersive HDR content, Dolby Atmos audio, and robust 5G connectivity. Built with a luxurious titanium frame.",
+        "strProductImage": [
+            "ic_iphone_15_pro_max 1",
+            "ic_iphone_15_pro_max 2",
+            "ic_iphone_15_pro_max 3",
+            "ic_iphone_15_pro_max 4",
+            "ic_iphone_15_pro_max 5"
+        ],
+        "categoryId": 13,
+        "objProductCategory": "iphone15"
+    },
+    {
+        "intProductId": 7,
+        "strProductName": "iPhone 15 Pro",
+        "strProductCategory": "Flagship Pro",
+        "floatProductPrice": 999,
+        "strProductDescription": "6.1\" premium iPhone with titanium edges and advanced photography.",
+        "strProductLargeDescription": "Compact yet mighty, the iPhone 15 Pro combines a stunning 6.1-inch OLED display with the might of the A17 Pro chip. Its triple-camera system with LiDAR scanner delivers professional-quality photos and AR experiences. With titanium edges and Ceramic Shield, it’s built to last.",
+        "strProductImage": [
+            "ic_iphone_15_pro 1",
+            "ic_iphone_15_pro 2",
+            "ic_iphone_15_pro 3",
+            "ic_iphone_15_pro 4",
+            "ic_iphone_15_pro 5"
+        ],
+        "categoryId": 13,
+        "objProductCategory": "iphone15"
+    },
+    {
+        "intProductId": 8,
+        "strProductName": "iPhone 15 Plus",
+        "strProductCategory": "Larger Standard",
+        "floatProductPrice": 899,
+        "strProductDescription": "Larger 6.7\" screen version of the iPhone 15, great for videos and reading.",
+        "strProductLargeDescription": "Perfect for those who love big screens, the iPhone 15 Plus features a vibrant 6.7-inch display, making it ideal for streaming and gaming. It houses a reliable A16 chip, excellent dual cameras, and an all-day battery that keeps up with your lifestyle.",
+        "strProductImage": [
+            "ic_iphone_15_plus 1",
+            "ic_iphone_15_plus 2",
+            "ic_iphone_15_plus 3",
+            "ic_iphone_15_plus 4",
+            "ic_iphone_15_plus 5"
+        ],
+        "categoryId": 13,
+        "objProductCategory": "iphone15"
+    },
+    {
+        "intProductId": 9,
+        "strProductName": "iPhone 15",
+        "strProductCategory": "Standard",
+        "floatProductPrice": 799,
+        "strProductDescription": "Flagship 2024 iPhone with A16 chip and vibrant colors.",
+        "strProductLargeDescription": "The iPhone 15 brings style and performance together. Featuring a sharp 6.1-inch OLED display, durable aluminum body, and vibrant color options. Its A16 chip ensures smooth multitasking, while improved cameras let you capture beautiful photos day or night.",
+        "strProductImage": [
+            "ic_iphone_15 1",
+            "ic_iphone_15 2",
+            "ic_iphone_15 3",
+            "ic_iphone_15 4",
+            "ic_iphone_15 5"
+        ],
+        "categoryId": 13,
+        "objProductCategory": "iphone15"
+    },
+    {
+        "intProductId": 10,
+        "strProductName": "iPhone 14 Plus",
+        "strProductCategory": "Larger Standard",
+        "floatProductPrice": 899,
+        "strProductDescription": "Big screen, great battery, perfect for streaming and gaming.",
+        "strProductLargeDescription": "Enjoy expansive visuals on the iPhone 14 Plus’s 6.7-inch display, perfect for videos and reading. Coupled with impressive battery life, A15 Bionic chip performance, and dual cameras, it’s a smart pick for those who want more screen without going Pro.",
+        "strProductImage": [
+            "ic_iphone_14_plus 1",
+            "ic_iphone_14_plus 2",
+            "ic_iphone_14_plus 3",
+            "ic_iphone_14_plus 4",
+            "ic_iphone_14_plus 5"
+        ],
+        "categoryId": 12,
+        "objProductCategory": "iphone14"
+    },
+    {
+        "intProductId": 11,
+        "strProductName": "iPhone 14",
+        "strProductCategory": "Standard",
+        "floatProductPrice": 799,
+        "strProductDescription": "Solid everyday iPhone with reliable dual cameras and 6.1\" display.",
+        "strProductLargeDescription": "The iPhone 14 offers trusted performance with its A15 Bionic chip, dual-camera system with Photonic Engine for improved low-light shots, and a beautiful 6.1-inch display. Experience iOS at its best with safety features like Crash Detection.",
+        "strProductImage": [
+            "ic_iphone_14 1",
+            "ic_iphone_14 2",
+            "ic_iphone_14 3",
+            "ic_iphone_14 4",
+            "ic_iphone_14 5"
+        ],
+        "categoryId": 12,
+        "objProductCategory": "iphone14"
+    },
+    {
+        "intProductId": 12,
+        "strProductName": "iPhone 13 mini",
+        "strProductCategory": "Small Phone",
+        "floatProductPrice": 699,
+        "strProductDescription": "Compact powerhouse with flagship performance in a tiny body.",
+        "strProductLargeDescription": "Love compact phones? The iPhone 13 mini packs flagship power into a tiny 5.4-inch form. It features the same A15 chip and dual cameras as its bigger siblings, ensuring you sacrifice nothing except bulk.",
+        "strProductImage": [
+            "ic_iphone_13_mini 1",
+            "ic_iphone_13_mini 2",
+            "ic_iphone_13_mini 3",
+            "ic_iphone_13_mini 4",
+            "ic_iphone_13_mini 5"
+        ],
+        "categoryId": 11,
+        "objProductCategory": "iphone13"
+    },
+    {
+        "intProductId": 13,
+        "strProductName": "iPhone 13",
+        "strProductCategory": "Standard",
+        "floatProductPrice": 799,
+        "strProductDescription": "Versatile iPhone with A15 chip and excellent battery life.",
+        "strProductLargeDescription": "With its balanced 6.1-inch size, the iPhone 13 provides top performance with the A15 Bionic chip, excellent cameras, long battery life, and bright Super Retina XDR display — making it a lasting favorite.",
+        "strProductImage": [
+            "ic_iphone_13 1",
+            "ic_iphone_13 2",
+            "ic_iphone_13 3",
+            "ic_iphone_13 4",
+            "ic_iphone_13 5"
+        ],
+        "categoryId": 11,
+        "objProductCategory": "iphone13"
+    },
+    {
+        "intProductId": 14,
+        "strProductName": "iPhone 13 Pro",
+        "strProductCategory": "Flagship Pro",
+        "floatProductPrice": 999,
+        "strProductDescription": "Triple-camera system and ProMotion display for silky smooth experience.",
+        "strProductLargeDescription": "The iPhone 13 Pro delivers an ultra-smooth 120Hz ProMotion display and triple-camera system with advanced photographic styles. Built for creatives who want the best video and photo capabilities.",
+        "strProductImage": [
+            "ic_iphone_13_pro 1",
+            "ic_iphone_13_pro 2",
+            "ic_iphone_13_pro 3",
+            "ic_iphone_13_pro 4",
+            "ic_iphone_13_pro 5"
+        ],
+        "categoryId": 11,
+        "objProductCategory": "iphone13"
+    },
+    {
+        "intProductId": 15,
+        "strProductName": "iPhone 13 Pro Max",
+        "strProductCategory": "Flagship Pro Max",
+        "floatProductPrice": 1099,
+        "strProductDescription": "Huge screen and massive battery, perfect for power users.",
+        "strProductLargeDescription": "Enjoy everything on a larger scale with the iPhone 13 Pro Max. Its giant 6.7-inch ProMotion display and powerful cameras make it perfect for power users. All while offering some of the best battery life on any iPhone.",
+        "strProductImage": [
+            "ic_iphone_13_pro_max 1",
+            "ic_iphone_13_pro_max 2",
+            "ic_iphone_13_pro_max 3",
+            "ic_iphone_13_pro_max 4",
+            "ic_iphone_13_pro_max 5"
+        ],
+        "categoryId": 11,
+        "objProductCategory": "iphone13"
+    },
+    {
+        "intProductId": 16,
+        "strProductName": "iPhone 12 mini",
+        "strProductCategory": "Small Phone",
+        "floatProductPrice": 699,
+        "strProductDescription": "Tiny yet powerful, fits any pocket with ease.",
+        "strProductLargeDescription": "Slip the iPhone 12 mini into any pocket. Despite its size, it boasts an OLED screen, dual cameras with Night mode, and 5G connectivity. A perfect blend of compact and capable.",
+        "strProductImage": [
+            "ic_iPhone_12_mini 1",
+            "ic_iPhone_12_mini 2",
+            "ic_iPhone_12_mini 3",
+            "ic_iPhone_12_mini 4",
+            "ic_iPhone_12_mini 5"
+        ],
+        "categoryId": 10,
+        "objProductCategory": "iphone12"
+    },
+    {
+        "intProductId": 17,
+        "strProductName": "iPhone 12",
+        "strProductCategory": "Standard",
+        "floatProductPrice": 799,
+        "strProductDescription": "Modern flat-edge design and dual cameras.",
+        "strProductLargeDescription": "The iPhone 12 brought back the iconic flat-edge design, along with an OLED display for stunning contrast and color. Powered by the A14 Bionic chip, it remains fast and future-proof.",
+        "strProductImage": [
+            "ic_iphone_12 1",
+            "ic_iphone_12 2",
+            "ic_iphone_12 3",
+            "ic_iphone_12 4",
+            "ic_iphone_12 5"
+        ],
+        "categoryId": 10,
+        "objProductCategory": "iphone12"
+    },
+    {
+        "intProductId": 18,
+        "strProductName": "iPhone 12 Pro",
+        "strProductCategory": "Flagship Pro",
+        "floatProductPrice": 999,
+        "strProductDescription": "LiDAR scanner and Pro camera system for creative professionals.",
+        "strProductLargeDescription": "The iPhone 12 Pro includes a LiDAR scanner for improved AR and low-light focus, paired with a triple-camera system. Its stainless steel build and Ceramic Shield make it as tough as it is elegant.",
+        "strProductImage": [
+            "ic_iPhone_12_Pro 1",
+            "ic_iPhone_12_Pro 2",
+            "ic_iPhone_12_Pro 3",
+            "ic_iPhone_12_Pro 4",
+            "ic_iPhone_12_Pro 5"
+        ],
+        "categoryId": 10,
+        "objProductCategory": "iphone12"
+    },
+    {
+        "intProductId": 19,
+        "strProductName": "iPhone 12 Pro Max",
+        "strProductCategory": "Flagship Pro Max",
+        "floatProductPrice": 1099,
+        "strProductDescription": "Largest screen and best cameras of the 12 series.",
+        "strProductLargeDescription": "The iPhone 12 Pro Max features the biggest display and sensor-shift optical image stabilization, delivering pro-level photography and video like never before.",
+        "strProductImage": [
+            "ic_iPhone_12_Pro_Max 1",
+            "ic_iPhone_12_Pro_Max 2",
+            "ic_iPhone_12_Pro_Max 3",
+            "ic_iPhone_12_Pro_Max 4",
+            "ic_iPhone_12_Pro_Max 5"
+        ],
+        "categoryId": 10,
+        "objProductCategory": "iphone12"
+    },
+    {
+        "intProductId": 20,
+        "strProductName": "iPhone 11",
+        "strProductCategory": "Standard",
+        "floatProductPrice": 699,
+        "strProductDescription": "Fun colors, ultra-wide camera and excellent battery.",
+        "strProductLargeDescription": "Still a favorite, the iPhone 11 introduced Night mode and ultra-wide shots, paired with playful colors and impressive battery life.",
+        "strProductImage": [
+            "ic_iphone_11 1",
+            "ic_iphone_11 2",
+            "ic_iphone_11 3",
+            "ic_iphone_11 4",
+            "ic_iphone_11 5"
+        ],
+        "categoryId": 9,
+        "objProductCategory": "iphone11"
+    },
+    {
+        "intProductId": 21,
+        "strProductName": "iPhone X",
+        "strProductCategory": "Flagship",
+        "floatProductPrice": 999,
+        "strProductDescription": "First iPhone with Face ID and edge-to-edge OLED.",
+        "strProductLargeDescription": "The iPhone X changed everything with its edge-to-edge OLED display and Face ID, laying the groundwork for the modern iPhone.",
+        "strProductImage": [
+            "ic_iphone_x 1",
+            "ic_iphone_x 2",
+            "ic_iphone_x 3",
+            "ic_iphone_x 4",
+            "ic_iphone_x 5"
+        ],
+        "categoryId": 8,
+        "objProductCategory": "iphoneX"
+    },
+    {
+        "intProductId": 23,
+        "strProductName": "iPhone 8",
+        "strProductCategory": "Standard",
+        "floatProductPrice": 699,
+        "strProductDescription": "Classic design with glass back and wireless charging.",
+        "strProductLargeDescription": "The iPhone 8 maintained the classic look but added wireless charging and a glass back for a more premium feel.",
+        "strProductImage": ["ic_iphone_8 1", "ic_iphone_8 2", "ic_iphone_8 3", "ic_iphone_8 4", "ic_iphone_8 5"],
+        "categoryId": 7,
+        "objProductCategory": "iphone8"
+    },
+    {
+        "intProductId": 24,
+        "strProductName": "iPhone 7",
+        "strProductCategory": "Standard",
+        "floatProductPrice": 649,
+        "strProductDescription": "Water-resistant with improved cameras.",
+        "strProductLargeDescription": "Bringing water resistance to iPhone for the first time, the iPhone 7 also featured stereo speakers and a refined camera system.",
+        "strProductImage": [
+            "ic_iphone_7 1",
+            "ic_iphone_7 2",
+            "ic_iphone_7 3",
+            "ic_iphone_7 4",
+            "ic_iphone_7 5"
+        ],
+        "categoryId": 6,
+        "objProductCategory": "iphone7"
+    },
+    {
+        "intProductId": 25,
+        "strProductName": "iPhone 6",
+        "strProductCategory": "Standard",
+        "floatProductPrice": 649,
+        "strProductDescription": "Slim new design with bigger screen over iPhone 5s.",
+        "strProductLargeDescription": "The iPhone 6 debuted a larger screen and a slim new build, setting a new design standard for years to come.",
+        "strProductImage": [
+            "ic_iphone_6 1",
+            "ic_iphone_6 2",
+            "ic_iphone_6 3",
+            "ic_iphone_6 4",
+            "ic_iphone_6 5"
+        ],
+        "categoryId": 5,
+        "objProductCategory": "iphone6"
+    },
+    {
+        "intProductId": 26,
+        "strProductName": "iPhone 5",
+        "strProductCategory": "Standard",
+        "floatProductPrice": 649,
+        "strProductDescription": "First iPhone with taller 4\" screen.",
+        "strProductLargeDescription": "The iPhone 5 was Apple’s first move to a taller screen, adding more real estate while staying pocket-friendly.",
+        "strProductImage": [
+            "ic_iphone_5 1",
+            "ic_iphone_5 2",
+            "ic_iphone_5 3",
+            "ic_iphone_5 4",
+            "ic_iphone_5 5"
+        ],
+        "categoryId": 4,
+        "objProductCategory": "iphone5"
+    },
+    {
+        "intProductId": 26,
+        "strProductName": "iPhone 4",
+        "strProductCategory": "Standard",
+        "floatProductPrice": 599,
+        "strProductDescription": "Retina display and glass design revolution.",
+        "strProductLargeDescription": "The iPhone 4 introduced the Retina display, delivering unmatched clarity and sharpness for its time.",
+        "strProductImage": [
+            "ic_iphone_4 1",
+            "ic_iphone_4 2",
+            "ic_iphone_4 3",
+            "ic_iphone_4 4",
+            "ic_iphone_4 5"
+        ],
+        "categoryId": 3,
+        "objProductCategory": "iphone4"
+    },
+    {
+        "intProductId": 27,
+        "strProductName": "iPhone 3G",
+        "strProductCategory": "Standard",
+        "floatProductPrice": 599,
+        "strProductDescription": "Added 3G data and App Store support.",
+        "strProductLargeDescription": "With faster 3G networking and the launch of the App Store, the iPhone 3G truly began the smartphone revolution.",
+        "strProductImage": [
+            "ic_iphone_3G 1",
+            "ic_iphone_3G 2",
+            "ic_iphone_3G 3",
+            "ic_iphone_3G 4",
+            "ic_iphone_3G 5"
+        ],
+        "categoryId": 2,
+        "objProductCategory": "iphone3"
+    },
+    {
+        "intProductId": 28,
+        "strProductName": "iPhone (original)",
+        "strProductCategory": "Original",
+        "floatProductPrice": 499,
+        "strProductDescription": "The revolutionary first iPhone that changed the world.",
+        "strProductLargeDescription": "The iPhone that started it all. Multi-touch, internet in your pocket, and a design that changed phones forever.",
+        "strProductImage": [
+            "ic_iphone 1",
+            "ic_iphone 2",
+            "ic_iphone 3",
+            "ic_iphone 4",
+            "ic_iphone 5"
+        ],
+        "categoryId": 1,
+        "objProductCategory": "iphone1"
+    }
+]

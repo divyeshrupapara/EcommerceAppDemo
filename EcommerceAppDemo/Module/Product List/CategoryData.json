@@ -1,0 +1,78 @@
+//  Category API for below JSON : https://mocki.io/v1/7a791441-6f53-41db-b243-961b8f14ebd5
+[
+    {
+        "categoryId": 0,
+        "categoryName": "All",
+        "categoryDisplayName": "All"
+    },
+    {
+        "categoryId": 14,
+        "categoryName": "Iphone 16",
+        "categoryDisplayName": "Iphone 16"
+    },
+    {
+        "categoryId": 13,
+        "categoryName": "Iphone 15",
+        "categoryDisplayName": "Iphone 15"
+    },
+    {
+        "categoryId": 12,
+        "categoryName": "Iphone 14",
+        "categoryDisplayName": "Iphone 14"
+    },
+    {
+        "categoryId": 11,
+        "categoryName": "Iphone 13",
+        "categoryDisplayName": "Iphone 13"
+    },
+    {
+        "categoryId": 10,
+        "categoryName": "Iphone 12",
+        "categoryDisplayName": "Iphone 12"
+    },
+    {
+        "categoryId": 9,
+        "categoryName": "Iphone 11",
+        "categoryDisplayName": "Iphone 11"
+    },
+    {
+        "categoryId": 8,
+        "categoryName": "Iphone X",
+        "categoryDisplayName": "Iphone X"
+    },
+    {
+        "categoryId": 7,
+        "categoryName": "Iphone 8",
+        "categoryDisplayName": "Iphone 8"
+    },
+    {
+        "categoryId": 6,
+        "categoryName": "Iphone 7",
+        "categoryDisplayName": "Iphone 7"
+    },
+    {
+        "categoryId": 5,
+        "categoryName": "Iphone 6",
+        "categoryDisplayName": "Iphone 6"
+    },
+    {
+        "categoryId": 4,
+        "categoryName": "Iphone 5",
+        "categoryDisplayName": "Iphone 5"
+    },
+    {
+        "categoryId": 3,
+        "categoryName": "Iphone 4",
+        "categoryDisplayName": "Iphone 4"
+    },
+    {
+        "categoryId": 2,
+        "categoryName": "Iphone 3G",
+        "categoryDisplayName": "Iphone 3"
+    },
+    {
+        "categoryId": 1,
+        "categoryName": "Iphone",
+        "categoryDisplayName": "Iphone"
+    }
+]
