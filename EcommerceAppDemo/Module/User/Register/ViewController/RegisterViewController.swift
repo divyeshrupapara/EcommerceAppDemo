@@ -1,9 +1,3 @@
-//
-//  RegisterViewController.swift
-//  EcommerceAppDemo
-//
-//  Created by Divyesh Rupapara on 10/07/25.
-//
 
 import UIKit
 import CoreData
@@ -27,7 +21,7 @@ class RegisterViewController: UIViewController {
         if objNavigateEditProfile == .EditProfile{
             self.title = "Edit Profile"
             btnRegisterSubmit.setTitle("Edit Profile", for: .normal)
-        }else {
+        } else {
             self.title = "Register"
             self.navigationItem.hidesBackButton = false
             self.navigationController?.isNavigationBarHidden = false
@@ -106,103 +100,81 @@ class RegisterViewController: UIViewController {
         let password = txtPassword.text ?? ""
         let confirmpassword = txtConfirmPassword.text ?? ""
         
-        guard let appDelegate = UIApplication.shared.delegate as? AppDelegate else { return }
-        let context = appDelegate.persistentContainer.viewContext
-        
-        let user = NSEntityDescription.insertNewObject(forEntityName: "User", into: context)
-        
-        user.setValue(username, forKey: "username")
-        user.setValue(email, forKey: "email")
-        user.setValue(password, forKey: "password")
-        user.setValue(lblDob.text ?? "", forKey: "dob")
-        
-        // Convert UIImage to Data
-        if let image = imgProfile.image, let imageData = image.jpegData(compressionQuality: 0.8) {
-            user.setValue(imageData, forKey: "profileImage")
-        }
-        
-        do {
-            try context.save()
-            print("✅ User registered successfully with image.")
-        } catch {
-            print("❌ Failed to save user: \(error.localizedDescription)")
-        }
-        
         if email.isEmpty && password.isEmpty && confirmpassword.isEmpty && username.isEmpty {
             UIAlertController.showAlert(title: "Missing Info", message: "Please enter your username email password and confirm password.", viewController : self)
-        }
-        
-        else if password.isEmpty && confirmpassword.isEmpty && username.isEmpty {
+        } else if password.isEmpty && confirmpassword.isEmpty && username.isEmpty {
             UIAlertController.showAlert(title: "Missing Info", message: "Please enter your username password and confirm password.", viewController : self)
-        }
-        
-        else if email.isEmpty  && confirmpassword.isEmpty && username.isEmpty {
+        } else if email.isEmpty  && confirmpassword.isEmpty && username.isEmpty {
             UIAlertController.showAlert(title: "Missing Info", message: "Please enter your username email and confirmpassword .", viewController : self)
-        }
-        
-        else if email.isEmpty && password.isEmpty  && username.isEmpty {
+        } else if email.isEmpty && password.isEmpty  && username.isEmpty {
             UIAlertController.showAlert(title: "Missing Info", message: "Please enter your username email and password.", viewController : self)
-        }
-        
-        else if email.isEmpty && password.isEmpty && confirmpassword.isEmpty  {
+        } else if email.isEmpty && password.isEmpty && confirmpassword.isEmpty  {
             UIAlertController.showAlert(title: "Missing Info", message: "Please enter your email password and confirmpassword.", viewController : self)
-        }
-        
-        else if username.isEmpty && email.isEmpty  {
+        } else if username.isEmpty && email.isEmpty  {
             UIAlertController.showAlert(title: "Missing Info", message: "Please enter your  username and email. ", viewController : self)
-        }
-        
-        else if username.isEmpty && password.isEmpty  {
+        } else if username.isEmpty && password.isEmpty  {
             UIAlertController.showAlert(title: "Missing Info", message: "Please enter your  username and password. ", viewController : self)
-        }
-        
-        else if username.isEmpty && confirmpassword.isEmpty  {
+        } else if username.isEmpty && confirmpassword.isEmpty  {
             UIAlertController.showAlert(title: "Missing Info", message: "Please enter your  username and confirmpassword. ", viewController : self)
-        }
-        
-        
-        else if email.isEmpty && password.isEmpty  {
+        } else if email.isEmpty && password.isEmpty  {
             UIAlertController.showAlert(title: "Missing Info", message: "Please enter your  email and password. ", viewController : self)
-        }
-        
-        else if email.isEmpty && confirmpassword.isEmpty  {
+        } else if email.isEmpty && confirmpassword.isEmpty  {
             UIAlertController.showAlert(title: "Missing Info", message: "Please enter your  email and confirmpassword. ", viewController : self)
-        }
-        
-        else if password.isEmpty && confirmpassword.isEmpty  {
+        } else if password.isEmpty && confirmpassword.isEmpty  {
             UIAlertController.showAlert(title: "Missing Info", message: "Please enter your  password and confirmpassword. ", viewController : self)
-        }
-        
-        
-        else if username.isEmpty  {
+        } else if username.isEmpty  {
             UIAlertController.showAlert(title: "UserName Is Missing", message: "Please enter your username", viewController : self)
-        }
-        
-        else if confirmpassword.isEmpty{
+        } else if confirmpassword.isEmpty {
             UIAlertController.showAlert(title: "Confirm Password Is Missing", message: "Please enter your confirmpassword", viewController : self)
-        }
-        
-        else if email.isEmpty{
+        } else if email.isEmpty {
             UIAlertController.showAlert(title: "Email Is Missing", message: "Please enter your email", viewController : self)
-        }
-        
-        else if !isValidEmail(email){
+        } else if !isValidEmail(email) {
             UIAlertController.showAlert(title: "Invalid Email", message: "Please enter a valid Email address.", viewController : self)
-        }
-        
-        else if password.isEmpty{
+        } else if password.isEmpty {
             UIAlertController.showAlert(title: "Password is Missing", message: "Please enter your password", viewController : self)
-        }
-        
-        else if !isValidPassword(password) {
+        } else if !isValidPassword(password) {
             UIAlertController.showAlert(title: "Invalid Password", message: "Password must be at least 8 characters long and include uppercase, lowercase, number, and special character.", viewController : self)
-        }
-        
-        else{
+        } else{
             
-            if confirmpassword != password{
+            if confirmpassword != password {
                 UIAlertController.showAlert(title: "Passwords Do Not Match", message: "The password and confirm password fields must be the same. Please try again.", viewController : self)
-            }else{
+            } else {
+                
+                guard let appDelegate = UIApplication.shared.delegate as? AppDelegate else { return }
+                let context = appDelegate.persistentContainer.viewContext
+                
+                let fetchRequest = NSFetchRequest<NSFetchRequestResult>(entityName: "User")
+                fetchRequest.predicate = NSPredicate(format: "email == %@", email)
+                
+                do {
+                    let existingUsers = try context.fetch(fetchRequest)
+                    if !existingUsers.isEmpty {
+                        UIAlertController.showAlert(title: "Email Exists", message: "This email is already registered.", viewController: self)
+                        return
+                    }
+                } catch {
+                    print(" Error checking existing email: \(error)")
+                }
+                
+                let user = NSEntityDescription.insertNewObject(forEntityName: "User", into: context)
+                
+                user.setValue(username, forKey: "username")
+                user.setValue(email, forKey: "email")
+                user.setValue(password, forKey: "password")
+                user.setValue(lblDob.text ?? "", forKey: "dob")
+                
+                if let image = imgProfile.image, let imageData = image.jpegData(compressionQuality: 0.8) {
+                    user.setValue(imageData, forKey: "profileImage")
+                }
+                
+                do {
+                    try context.save()
+                    print("User registered successfully with image.")
+                } catch {
+                    print("Failed to save user: \(error.localizedDescription)")
+                    UIAlertController.showAlert(title: "Error", message: "Something went wrong while saving.", viewController: self)
+                }
+                
                 let storyboard = UIStoryboard(name: "ProductStoryboard", bundle: nil)
                 if let pVC = storyboard.instantiateViewController(withIdentifier: "ViewController") as? ViewController {
                     self.navigationController?.pushViewController(pVC, animated: true)

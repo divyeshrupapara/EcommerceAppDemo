@@ -1,5 +1,6 @@
 
 import UIKit
+import CoreData
 
 class LogInViewController: UIViewController {
     
@@ -21,6 +22,8 @@ class LogInViewController: UIViewController {
         
         viewStyle(textfield: [txtEmail, txtPassword, btnLogIn])
         
+        fetchAllUsers()
+        
     }
     
     func viewStyle(textfield: [UIView]){
@@ -41,13 +44,30 @@ class LogInViewController: UIViewController {
         return emailTest.evaluate(with: email)
     }
     
-    func isValidPassword(_ password: String) -> Bool {
-        let passwordRegex = "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[@$!%*?&])[A-Za-z\\d@$!%*?&]{8,}$"
-        let passwordTest = NSPredicate(format: "SELF MATCHES %@", passwordRegex)
-        return passwordTest.evaluate(with: password)
-    }
-    
-    @IBAction func btnForgetPasswordButton(_ sender: Any) {
+    func fetchAllUsers() {
+        guard let appDelegate = UIApplication.shared.delegate as? AppDelegate else { return }
+        let context = appDelegate.persistentContainer.viewContext
+
+        let fetchRequest = NSFetchRequest<NSManagedObject>(entityName: "User")
+
+        do {
+            let users = try context.fetch(fetchRequest)
+
+            if users.isEmpty {
+                print(" No users found in Core Data.")
+            } else {
+                print(" Users found: \(users.count)")
+                for (index, user) in users.enumerated() {
+                    let username = user.value(forKey: "username") as? String ?? "No Name"
+                    let email = user.value(forKey: "email") as? String ?? "No Email"
+                    let password = user.value(forKey: "password") as? String ?? "NO Password"
+                    let dob = user.value(forKey: "dob") as? String ?? "No DOB"
+                    print("User \(index + 1): \(username), \(email),\(password), \(dob)")
+                }
+            }
+        } catch {
+            print(" Failed to fetch users: \(error.localizedDescription)")
+        }
     }
     
     @IBAction func tappedLogInButton(_ sender: Any){
@@ -59,20 +79,48 @@ class LogInViewController: UIViewController {
             UIAlertController.showAlert(title: "Missing Information", message: "Please enter both Email and Password.", viewController: self)
         } else if email.isEmpty {
             UIAlertController.showAlert(title: "Email Missing", message: "Please enter your Email.", viewController: self)
-        } else if !isValidEmail(email) {
-            UIAlertController.showAlert(title: "Invalid Email", message: "Please enter a valid Email address.", viewController: self)
         } else if password.isEmpty {
             UIAlertController.showAlert(title: "Password Missing", message: "Please enter your Password.", viewController: self)
-        } else if !isValidPassword(password) {
-            UIAlertController.showAlert(title: "Invalid Password", message: "Password must be at least 8 characters long and include uppercase, lowercase, number, and special character.", viewController: self)
         } else {
             //            UserDefaults.standard.set(true, forKey: "isLoggedin")
             //            UserDefaults.standard.synchronize()
-            KeychainHelper.save(key: "isLoggedin", value: "true")
+//            KeychainHelper.save(key: "isLoggedin", value: "true")
             
-            let storyboard = UIStoryboard(name: "ProductStoryboard", bundle: nil)
-            if let pVC = storyboard.instantiateViewController(withIdentifier: "ViewController") as? ViewController {
-                self.navigationController?.pushViewController(pVC, animated: true)
+            guard let appDelegate = UIApplication.shared.delegate as? AppDelegate else { return }
+            let context = appDelegate.persistentContainer.viewContext
+            
+            let fetchRequest = NSFetchRequest<NSManagedObject>(entityName: "User")
+            fetchRequest.predicate = NSPredicate(format: "email == %@ AND password == %@", email, password)
+            
+            do {
+                let users = try context.fetch(fetchRequest)
+                print("")
+                
+                if users.count > 0 {
+                    print("Login successful")
+                    KeychainHelper.save(key: "isLoggedin", value: "true")
+                    KeychainHelper.save(key: "LoggedInUserEmail", value: email)
+                    
+                    let storyboard = UIStoryboard(
+                        name: "ProductStoryboard",
+                        bundle: nil
+                    )
+                    if let vc = storyboard.instantiateViewController(
+                        withIdentifier: "ViewController"
+                    ) as? ViewController {
+                        self.navigationController?.pushViewController(
+                            vc,
+                            animated: true
+                        )
+                    }
+                }
+                else {
+                    UIAlertController.showAlert(title: "Error", message: "Invalid Email or Password", viewController: self)
+                }
+            }
+            catch {
+                print("Fetch failed: \(error.localizedDescription)")
+                UIAlertController.showAlert(title: "Error", message: "Something went wrong.", viewController: self)
             }
         }
     }

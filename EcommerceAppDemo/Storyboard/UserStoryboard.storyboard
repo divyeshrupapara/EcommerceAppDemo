@@ -74,7 +74,7 @@
                                                                     <color key="titleColor" name="ButtonBackGroundColor"/>
                                                                 </state>
                                                                 <connections>
-                                                                    <action selector="btnForgetPasswordClick:" destination="Ua4-MY-JWs" eventType="touchUpInside" id="dxv-Aj-YKv"/>
+                                                                    <action selector="btnForgetPasswordClick:" destination="Ua4-MY-JWs" eventType="touchUpInside" id="zHd-1f-aJF"/>
                                                                 </connections>
                                                             </button>
                                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9Wy-wk-vn8">

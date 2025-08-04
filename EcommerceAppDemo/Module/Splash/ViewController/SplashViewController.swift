@@ -18,27 +18,25 @@ class SplashViewController: UIViewController {
     
     override func viewDidAppear(_ animated: Bool) {
         sleep(3)
-        //        if UserDefaults.standard.value(forKey: "isLoggedin") as? Bool == true {
-        //            let storyboard = UIStoryboard(name: "ProductStoryboard", bundle: nil)
-        //            if let pVC = storyboard.instantiateViewController(withIdentifier: "ViewController") as? ViewController {
-        //                self.navigationController?.pushViewController(pVC, animated: true)
-        //            }
-        //        }else {
-        //            let storyboard = UIStoryboard(name: "UserStoryboard", bundle: nil)
-        //            if let pVC = storyboard.instantiateViewController(withIdentifier: "LogInViewController") as? LogInViewController {
-        //                self.navigationController?.pushViewController(pVC, animated: true)
-        //            }
-        //        }
-        
+       
         if KeychainHelper.get(key: "isLoggedin") == "true" {
-            let storyboard = UIStoryboard(name: "ProductStoryboard", bundle: nil)
-            if let pVC = storyboard.instantiateViewController(withIdentifier: "ViewController") as? ViewController {
-                self.navigationController?.pushViewController(pVC, animated: true)
+            let storyboard = UIStoryboard(
+                name: "ProductStoryboard",
+                bundle: nil
+            )
+            if let vc = storyboard.instantiateViewController(
+                withIdentifier: "ViewController"
+            ) as? ViewController {
+                self.navigationController?.pushViewController(
+                    vc,
+                    animated: true
+                )
             }
-        }else {
+        }
+        else {
             let storyboard = UIStoryboard(name: "UserStoryboard", bundle: nil)
-            if let pVC = storyboard.instantiateViewController(withIdentifier: "LogInViewController") as? LogInViewController {
-                self.navigationController?.pushViewController(pVC, animated: true)
+            if let vc = storyboard.instantiateViewController(withIdentifier: "LogInViewController") as? LogInViewController {
+                self.navigationController?.pushViewController(vc, animated: true)
             }
         }
     }

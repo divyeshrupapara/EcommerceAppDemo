@@ -114,6 +114,7 @@ extension SettingViewController : UITableViewDataSource {
             
         }
     }
+    
     func showAlert(title: String, message: String) {
         
         let alert = UIAlertController(title: title, message: message, preferredStyle: .alert)
@@ -135,7 +136,6 @@ extension SettingViewController : UITableViewDataSource {
     }
     
 }
-
 
 enum PageType {
     case PrivacyPolicy
